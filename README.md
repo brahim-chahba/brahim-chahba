@@ -1,178 +1,112 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Brahim%20Chahba&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Backend%20and%20AI%20Engineer%20%7C%20Spring%20Boot%20%7C%20LLMs%20%7C%20ENSAH&descAlignY=58&descSize=16"/>
 
-<!-- ═══════════════════════════  BADGES  ═══════════════════════════ -->
+
 <p align="center">
-  <a href="https://github.com/brahim-chahba">
-    <img src="https://komarev.com/ghpvc/?username=brahim-chahba&label=Profile+Views&color=0e75b6&style=flat" />
-  </a>
-  <a href="https://github.com/brahim-chahba?tab=followers">
-    <img src="https://img.shields.io/github/followers/brahim-chahba?label=Followers&style=social" />
-  </a>
+  <img alt="What I build" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&center=true&vCenter=true&width=640&height=50&duration=3200&pause=900&color=58A6FF&lines=AI+%26+software+engineer;Building+secure+harnesses+for+AI+agents;RAG+over+Moroccan+law+in+French+%26+Arabic;Reliable+data+%26+ML+pipelines;Tested.+Measured.+Shipped."/>
 </p>
 
-<!-- ═══════════════════════════  TYPING  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&center=true&vCenter=true&width=650&height=60&duration=3500&pause=800&color=58A6FF&lines=Building+intelligent+web+%26+AI+solutions+%F0%9F%A4%96;Fine-tuning+LLMs+on+Moroccan+legal+data+%E2%9A%96%EF%B8%8F;From+Java+backends+to+Azure+ML+endpoints+%E2%98%81%EF%B8%8F;Always+learning%2C+always+shipping+%F0%9F%9A%80" />
+  <a href="https://portfolio-brahix.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/brahimchahba/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:brahimchahba9@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<br/>
+# Hey there, I'm Brahim Chahba
 
-<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
-<table align="center" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td valign="top" width="55%">
+**4th-year engineering student at ENSAH** · Morocco  
+**AI & Software Engineer**: I build secure, testable systems for AI agents  
+Turning models into products: from fine-tuned LLMs to production backends and data platforms  
 
-### 👋 About Me
+---
 
-```yaml
-name     : Brahim Chahba
-school   : ENSAH — 4th year engineering student
-location : Morocco 🇲🇦
-focus    : AI/ML ·  Backend for Intelligent Systems · Cloud
-status   : Open to internships & opportunities
-```
+## About Me
 
--  Building a **Legal RAG Chatbot** for Moroccan law *(Qwen2.5 · Fine-tuning)*
--  Deployed **Fake News Detection** end-to-end on Azure ML + React
--  Solid **Java EE & Spring Boot** backend background
--  Into **Backend,AI**
--  Learning something new every single day
+- Building **Everdawn**, a secure harness where AI agents propose and the system decides
+- Built **AtlasLegalAI**, a multilingual RAG assistant for Moroccan law on a LoRA fine-tuned Qwen2.5
+- Engineering **reliable data & ML pipelines**: idempotent, observable, tested in CI
+- Solid **Java EE & Spring Boot** backend foundation, now extending into AI systems
+- **Open to internships** and collaboration on AI, agents and backend projects
 
-</td>
-<td valign="top" width="45%" align="center">
+---
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
+## How I Build
 
-</td>
-</tr>
-</table>
+- **Test first**: every change starts with a failing test and ends with a green suite
+- **Secure by default**: least privilege, sandboxing, no secrets in code
+- **Measure, don't guess**: benchmarks and ablations over opinions
+- **Small, reviewable changes**: one concern per commit, decisions written down
 
-<!-- ═══════════════════════  CONNECT  ═══════════════════════════ -->
-<p align="center">
-  <a href="mailto:brahimchahba9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/brahimchahba/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/brahim-chahba" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+---
+
+## Featured Projects
+
+- **[Everdawn](https://github.com/brahim-chahba/everdawn)**: harness for AI software agents. Agents propose, Everdawn decides: rootless sandbox, hash-chained audit log, provider switching (Codex · Claude · cloud · local) and pinned, sandboxed extensions (skills · MCP · hooks)  
+  `Node.js` `Linux namespaces` `MCP`
+- **[AtlasLegalAI](https://github.com/brahim-chahba/moroccan-legal-chatbot)** · [live demo](https://legalchat-maroc.vercel.app/): RAG assistant for Moroccan law in French and Arabic, with Qwen2.5-3B fine-tuned via LoRA (4-bit, Unsloth), FAISS semantic search on multilingual E5 embeddings, FastAPI and React  
+  `Qwen2.5` `LoRA` `FAISS` `LangChain` `FastAPI` `React`
+- **[Internship Engine](https://github.com/brahim-chahba/intern-engine-showcase)**: self-hosted pipeline that discovers, deduplicates and ranks opportunities against candidate profiles, then notifies exactly once; soft-failing adapters, idempotent upserts, PostgreSQL row locking, CI with integration tests  
+  `Python` `PostgreSQL` `SQLAlchemy` `FastAPI` `Docker` `GitHub Actions`
+- **[Job Intelligence Platform](https://github.com/brahim-chahba/Job-recommendation-pipeline)**: daily scraping across Morocco and France into a MinIO lakehouse (bronze/silver/gold) and PostgreSQL warehouse, orchestrated by Airflow, served through FastAPI analytics, an ML job matcher and a React UI  
+  `Airflow` `MinIO` `PostgreSQL` `FastAPI` `React`
+- **[Fake News Detection](https://github.com/brahim-chahba/Fake-news-detection-azure)** · [live demo](https://tbpress.vercel.app/): DistilBERT fine-tune → Azure ML managed endpoint → React UI, end to end  
+  `DistilBERT` `Azure ML` `MLflow` `React`
+
+More on my **[portfolio](https://portfolio-brahix.vercel.app)**
+
+---
+
+## Tech Stack
+
+<p align="center"><b>Backend</b><br/><br/>
+  <img alt="Java, Spring, Hibernate, Maven, Node.js, FastAPI, Flask" src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,nodejs,fastapi,flask"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2"/>
-
-
-<!-- ═══════════════════════  PROJECTS  ════════════════════════════ -->
-<h2 align="center"> Featured Projects</h2>
-
-<div align="center">
-
-| Project | Description | Stack |
-|---|---|---|
-|  **[Moroccan Legal Chatbot](https://github.com/brahim-chahba/moroccan-legal-chatbot)** | Fine-tuned Qwen2.5 3B on Moroccan law for legal Q&A, with future RAG over official legal PDFs | `Python` `Qwen2.5` `Fine-tuning` `LangChain` |
-|  **[Fake News Detection](https://github.com/brahim-chahba/Fake-news-detection-azure)** | End-to-end NLP: DistilBERT fine-tune → Azure ML managed endpoint → React inference UI | `DistilBERT` `Azure ML` `MLflow` `React` |
-|  **[Job-recommendation](https://github.com/brahim-chahba/Job-recommendation-pipeline)** | Automated data engineering pipeline for job recommendations, orchestrated with Apache Airflow | `AirFlow` `FastAPI` `Python` `Docker ` `PostgreSQL ` |
-|  **[Static Site on AWS](https://github.com/brahim-chahba/host-website-on-Amazon-S3)** | Full static hosting setup with S3, bucket policy, and CloudFront HTTPS | `AWS S3` `CloudFront` `IAM` |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2"/>
-
-<!-- ═══════════════════════  TECH STACK  ══════════════════════════ -->
-<h2 align="center">💻 Tech Stack</h2>
-
-<details open>
-<summary><b> Backend & Software Engineering</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java_EE-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b> AI / ML & Data</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b> Frontend</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b> Cloud & DevOps</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/Azure_ML-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-</details>
-
-<details open>
-<summary><b> Databases</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-</p>
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=2"/>
-
-
-<!-- ═══════════════════════  SNAKE  ═══════════════════════════════ -->
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/brahim-chahba/brahim-chahba/output/dist/github-contribution-grid-snake.svg"/>
+<p align="center"><b>AI / ML</b><br/><br/>
+  <img alt="Python, scikit-learn, Anaconda" src="https://skillicons.dev/icons?i=python,sklearn,anaconda"/><br/>
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white"/>
+  <img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
 
-<!-- ═══════════════════════  CERTIFICATIONS  ══════════════════════ -->
-<h2 align="center">🏅 Certifications</h2>
-
-<p align="center">
-  <br/><br/>
-  <a href="https://coursera.org">
-    <img src="https://img.shields.io/badge/Supervised_ML:_Regression_%26_Classification-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-  </a>
-  <a href="https://online.stanford.edu">
-    <img src="https://img.shields.io/badge/Stanford_Online-8C1515?style=for-the-badge&logo=academia&logoColor=white"/>
-  </a>
+<p align="center"><b>Cloud & DevOps</b><br/><br/>
+  <img alt="Docker, Linux, Bash, Git, GitHub Actions, AWS, Azure, Airflow" src="https://skillicons.dev/icons?i=docker,linux,bash,git,githubactions,aws,azure,airflow"/>
 </p>
 
-<!-- ═══════════════════════  FOOTER  ══════════════════════════════ -->
-<br/>
+<p align="center"><b>Databases</b> &nbsp;·&nbsp; <b>Frontend</b><br/><br/>
+  <img alt="PostgreSQL, MySQL, MongoDB" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+  &nbsp;&nbsp;&nbsp;
+  <img alt="React, JavaScript, Tailwind, HTML" src="https://skillicons.dev/icons?i=react,js,tailwind,html"/>
+</p>
+
+---
+
+## Contributions
+
 <p align="center">
-  <i>Open to internships & freelance — AI, backend, data & cloud 🚀</i>
-  <br/>
+  <img width="100%" alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/brahim-chahba/brahim-chahba/output/dist/github-contribution-grid-snake.svg"/>
+</p>
+
+---
+
+## Certifications
+
+- **Supervised Machine Learning: Regression and Classification**, Stanford Online · Coursera
+
+---
+
+## Reach Me
+
+- Portfolio: **[portfolio-brahix.vercel.app](https://portfolio-brahix.vercel.app)**
+- LinkedIn: [linkedin.com/in/brahimchahba](https://www.linkedin.com/in/brahimchahba/)
+- Email: **brahimchahba9@gmail.com**
+
+---
+
+<p align="center">
+  Thanks for stopping by. Feel free to explore my projects and connect anytime.<br/>
   <i>"Build things that matter, ship things that work."</i>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
