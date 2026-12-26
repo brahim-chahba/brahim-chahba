@@ -12,7 +12,7 @@
 
 # Hey there, I'm Brahim Chahba
 
-**4th-year engineering student at ENSAH** · Morocco  
+** Final-year engineering student at ENSAH** · Morocco  
 **AI & Software Engineer**: I build secure, testable systems for AI agents  
 Turning models into products: from fine-tuned LLMs to production backends and data platforms  
 
